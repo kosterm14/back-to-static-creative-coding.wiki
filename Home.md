@@ -85,3 +85,7 @@ Ik heb hiernaast een animatie gebruikt doormiddel van keyframes die ervoor zorgt
 </script>
 ```
 Ik heb gebruik gemaakt van de Web Storage API om de data van de huidige sessie op te slaan. Zo kan ik ervoor zorgen dat de loading screen alleen de eerste keer dat de pagina geladen wordt getoond wordt en niet bij elke refresh van de home page.
+
+### Verbeterpunten
+1. Hoewel ik gebruik heb gemaakt van het blurs and gradients en page-transition gedeelte van de prompt, is het niet echt insane geworden.
+2. Ik gebruik nu een onMount delay van 3000ms voor mijn loadingscreen, er wordt niet echt iets geladen dus een loading screen is niet eens echt nodig.
