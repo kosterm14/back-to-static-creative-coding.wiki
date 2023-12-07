@@ -1,21 +1,71 @@
-https://conceptroulette.fdnd.nl/
+Ik ga elke week een idee van de [FDND concept roulette](https://conceptroulette.fdnd.nl/) maken en dit process hieronder documenteren.
 
-# Idee 1 - Een over the top cursor effect
+# Week 1
+
+## Idee 1 - Een over the top cursor effect
 
 ### `Pretty` `maximalist` `cursor effect`
 
-https://github.com/malik-tillman/Fluid-JS
-https://github.com/PavelDoGreat/WebGL-Fluid-Simulation
-https://paveldogreat.github.io/WebGL-Fluid-Simulation/
+Ik kreeg meteen het idee om de [library](https://github.com/malik-tillman/Fluid-JS) te gebruiken die Justus ons heeft laten zien tijdens een college.  Ik heb hieronder een video van hoe dit effect eruit ziet.
+
+De website waarop ik dit getest heb is [hier](https://paveldogreat.github.io/WebGL-Fluid-Simulation/) te vinden.
 
 https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/15d970ce-fe8b-4b1c-88c9-d57900edddd5
 
-https://github.com/mharrys/fluids-2d
-https://www.csc.kth.se/~mathar/fluids-2d/
+Dit is het perfecte voorbeeld voor mij. Het is mooi, over the top, en het is bestuurbaar met de cursor. Perfect dus! Ik heb geprobeerd de library te downloaden maar het lukte me uiteindelijk niet deze werkend te krijgen.
+
+Ik vond een [alternatief](https://github.com/mharrys/fluids-2d) maar deze was helemaal niet zo over the top als ik zou willen. Ik koos er dus voor deze niet te gebruiken en een nieuwe prompt te nemen op de roulette.
+
+De website waarop ik deze getest heb is [hier](https://www.csc.kth.se/~mathar/fluids-2d/) te vinden.
 
 https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/772babfc-0062-487a-b2f4-f4dae67a1e3f
 
-
-# Idee 1 - Een hexagon page transition
+## Idee 2 - Een hexagon page transition
 
 ### `Insane` `blurs and gradients` `page-transition`
+
+Ik had meteen een idee voor deze prompt, ik heb deze uitgewerkt in een Figma prototype om het zo beter te visualiseren.
+
+Ik heb na wat googlen [dit codepen voorbeeld](https://codepen.io/uiswarup/pen/ExjZrdQ) gebruikt als inspiratie om de hexagons te krijgen.
+
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/b9b5e2c9-c224-47ef-acef-63236b752714" width= 50%>
+
+```css
+background: radial-gradient(circle, transparent, var(--vtDarkBlue) 40%);
+background: radial-gradient(circle, transparent, var(--vtYellow) 90%);
+
+@keyframes blur {
+        0% {
+            opacity: 100%;
+        }
+        50% {
+            opacity: 75%;
+        }
+        100% {
+            opacity: 0%;
+        }
+    }
+```
+Ik heb radial-gradients gebruikt om een soort effect te creëren waardoor er een illusie komt die ervoor zorgt dat het lijkt alsof er diepte is in het midden van het scherm. Zo let de gebruiker meer op het Visual Thinking logo in het midden.
+
+Ik heb hiernaast een animatie gebruikt doormiddel van keyframes die ervoor zorgt dat de loading screen langzaam weg blurred om zo de echte content te tonen.
+
+```js
+<script>
+    import { onMount } from 'svelte';
+
+    let loading = true;
+
+    onMount(() => {
+        if (sessionStorage.getItem('alreadyLoaded')) {
+            loading = false;
+        } else {
+            sessionStorage.setItem('alreadyLoaded', 'true');
+            setTimeout(() => {
+                loading = false;
+            }, 3000);
+        }
+    });
+</script>
+```
+Ik heb gebruik gemaakt van de Web Storage API om de data van de huidige sessie op te slaan. Zo kan ik ervoor zorgen dat de loading screen alleen de eerste keer dat de pagina geladen wordt getoond wordt en niet bij elke refresh van de home page.
