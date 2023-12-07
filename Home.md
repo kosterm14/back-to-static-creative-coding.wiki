@@ -1,5 +1,5 @@
 Ik ga elke week een idee van de [FDND concept roulette](https://conceptroulette.fdnd.nl/) maken en dit process hieronder documenteren.
-- Week 1
+- [Week 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#week-1)
 
 # Week 1
 
