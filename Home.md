@@ -41,6 +41,9 @@ Het idee is dat het ding in het midden het Visual Thinking logo is. Ik heb ervoo
 Ik heb na wat googlen [dit codepen voorbeeld](https://codepen.io/uiswarup/pen/ExjZrdQ) gebruikt als inspiratie om de hexagons te krijgen.
 
 ### Resultaat
+
+https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/5afce62a-4c80-4286-af8c-1c50567904b2
+
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/b9b5e2c9-c224-47ef-acef-63236b752714" width= 50%>
 
 ```css
