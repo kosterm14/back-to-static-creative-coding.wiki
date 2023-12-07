@@ -53,7 +53,7 @@ Ik heb radial-gradients gebruikt om een soort effect te creëren waardoor er een
 
 Ik heb hiernaast een animatie gebruikt doormiddel van keyframes die ervoor zorgt dat de loading screen langzaam weg blurred om zo de echte content te tonen.
 
-```js
+```svelte
 <script>
     import { onMount } from 'svelte';
 
