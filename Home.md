@@ -25,7 +25,9 @@ https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/772b
 
 ### `Insane` `blurs and gradients` `page-transition`
 
-Ik had meteen een idee voor deze prompt, ik heb deze uitgewerkt in een Figma prototype om het zo beter te visualiseren.
+Ik had meteen een idee voor deze prompt, ik heb deze uitgewerkt in een Figma prototype om het zo beter te visualiseren. Het lukte me uiteindelijk jammer genoeg niet om dit idee werkelijkheid te maken.
+
+Ik koos er toen voor om te gaan voor een loading screen in plaats van een echte page-transition. Ik heb hier een snel ontwerp voor gemaakt.
 
 Ik heb na wat googlen [dit codepen voorbeeld](https://codepen.io/uiswarup/pen/ExjZrdQ) gebruikt als inspiratie om de hexagons te krijgen.
 
