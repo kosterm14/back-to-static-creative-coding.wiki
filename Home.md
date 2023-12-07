@@ -1,4 +1,4 @@
-Ik ga elke week een idee van de [FDND concept roulette](https://conceptroulette.fdnd.nl/) maken en dit process hieronder documenteren.
+Ik ga elke week een idee van de [FDND concept roulette](https://conceptroulette.fdnd.nl/) maken en dit proces hieronder documenteren.
 - [Week 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#week-1)
 
 # Week 1
@@ -25,12 +25,22 @@ https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/772b
 
 ### `Insane` `blurs and gradients` `page-transition`
 
-Ik had meteen een idee voor deze prompt, ik heb deze uitgewerkt in een Figma prototype om het zo beter te visualiseren. Het lukte me uiteindelijk jammer genoeg niet om dit idee werkelijkheid te maken.
+Ik had meteen een idee voor deze prompt, Ik ik heb deze snel uitgewerkt in een Figma prototype om het zo beter te visualiseren. Het lukte me uiteindelijk jammer genoeg niet om dit idee werkelijkheid te maken. 
+
+Het idee was dat er een hexagon grid spawnde om de knop heen die je ingedrukt had. Dit lege grid zou daarna ingevuld worden vanuit het midden. Het midden is de positie van de knop die je ingedrukt hebt. De kleur zou zich ook aanpassen aan de ingedrukte knop. Zodra dit grid gevuld was zou het proces reversen (van buiten naar binnen) en dan bevind je je op de andere pagina als het grid weer leeg is.
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/c0d63ec3-9af2-4830-a443-c0e5badf4d2b)
+
 
 Ik koos er toen voor om te gaan voor een loading screen in plaats van een echte page-transition. Ik heb hier een snel ontwerp voor gemaakt.
 
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/cf7d95a4-8018-46be-bc37-06036286bddd" width= 50%>
+
+Het idee is dat het ding in het midden het Visual Thinking logo is. Ik heb ervoor gekozen de letters eruit te laten omdat ik het minimalistisch wou laten.
+
 Ik heb na wat googlen [dit codepen voorbeeld](https://codepen.io/uiswarup/pen/ExjZrdQ) gebruikt als inspiratie om de hexagons te krijgen.
 
+### Resultaat
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/b9b5e2c9-c224-47ef-acef-63236b752714" width= 50%>
 
 ```css
