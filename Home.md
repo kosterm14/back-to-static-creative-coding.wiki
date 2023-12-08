@@ -94,10 +94,12 @@ Ik heb hiervoor sessionStorage gebruikt. sessionStorage werkt een beetje als coo
 Je hebt ook localStorage, dit doet hetzelfde maar bewaart het zelfs als de tab gesloten wordt. Het voordeel van deze is dat deze een veel grotere storage heeft dan sessionStorage.
 
 ### Presentaties
-06/12
-Ik heb 
+- 06/12
 
-08/12
+We hebben vandaag onze voortgang van de creative coding opdracht aan elkaar laten zien in een groepje.
+
+- 08/12
+
 Ik heb vandaag een code/design review gehad met wat eerstejaars en hier [issues op mijn pagina](https://github.com/kosterm14/back-to-static-creative-coding/issues) van gekregen en ook heb ik wat [issues aan hun gegeven](https://github.com/lisagjh/fix-the-flow-interactive-website/issues/6).
 
 ### Verbeterpunten
