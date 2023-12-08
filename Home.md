@@ -53,11 +53,17 @@ background: radial-gradient(circle, transparent, var(--vtYellow) 90%);
 
 @keyframes blur {
         0% {
+            opacity: 75%;
+        }
+
+        25% {
             opacity: 100%;
         }
+
         50% {
             opacity: 75%;
         }
+
         100% {
             opacity: 0%;
         }
