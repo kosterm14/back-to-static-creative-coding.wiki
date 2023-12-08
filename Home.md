@@ -66,6 +66,7 @@ background: radial-gradient(circle, transparent, var(--vtYellow) 90%);
 Ik heb radial-gradients gebruikt om een soort effect te creëren waardoor er een illusie komt die ervoor zorgt dat het lijkt alsof er diepte is in het midden van het scherm. Zo let de gebruiker meer op het Visual Thinking logo in het midden.
 
 Ik heb hiernaast een animatie gebruikt doormiddel van keyframes die ervoor zorgt dat de loading screen langzaam weg blurred om zo de echte content te tonen.
+### Web Storage API
 
 ```svelte
 <script>
@@ -85,8 +86,12 @@ Ik heb hiernaast een animatie gebruikt doormiddel van keyframes die ervoor zorgt
     });
 </script>
 ```
-### Web Storage API
+
 Ik heb gebruik gemaakt van de [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) om de data van de huidige sessie op te slaan. Zo kan ik ervoor zorgen dat de loading screen alleen de eerste keer dat de pagina geladen wordt getoond wordt en niet bij elke refresh van de home page.
+
+Ik heb hiervoor sessionStorage gebruikt. sessionStorage werkt een beetje als cookies, het maakt een storage area die de data van de huidige sessie bewaart. Deze data wordt bewaart tot de tab gesloten wordt.
+
+Je hebt ook localStorage, dit doet hetzelfde maar bewaart het zelfs als de tab gesloten wordt.
 
 ### Verbeterpunten
 1. Hoewel ik gebruik heb gemaakt van het blurs and gradients en page-transition gedeelte van de prompt, is het niet echt insane geworden.
