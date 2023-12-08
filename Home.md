@@ -102,7 +102,7 @@ Je hebt ook localStorage, dit doet hetzelfde maar bewaart het zelfs als de tab g
 ### Presentaties
 - 06/12
 
-We hebben vandaag onze voortgang van de creative coding opdracht aan elkaar laten zien in een groepje.
+We hebben vandaag onze voortgang van de creative coding opdracht aan elkaar laten zien in een groepje maar ik had nog niet echt iets om te laten zien.
 
 - 08/12
 
