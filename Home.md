@@ -93,6 +93,13 @@ Ik heb hiervoor sessionStorage gebruikt. sessionStorage werkt een beetje als coo
 
 Je hebt ook localStorage, dit doet hetzelfde maar bewaart het zelfs als de tab gesloten wordt. Het voordeel van deze is dat deze een veel grotere storage heeft dan sessionStorage.
 
+### Presentaties
+06/12
+Ik heb 
+
+08/12
+Ik heb vandaag een code/design review gehad met wat eerstejaars en hier [issues op mijn pagina](https://github.com/kosterm14/back-to-static-creative-coding/issues) van gekregen en ook heb ik wat [issues aan hun gegeven](https://github.com/lisagjh/fix-the-flow-interactive-website/issues/6).
+
 ### Verbeterpunten
 1. Hoewel ik gebruik heb gemaakt van het blurs and gradients en page-transition gedeelte van de prompt, is het niet echt insane geworden.
 2. Ik gebruik nu een onMount delay van 3000ms voor mijn loadingscreen, er wordt niet echt iets geladen dus een loading screen is niet eens echt nodig.
