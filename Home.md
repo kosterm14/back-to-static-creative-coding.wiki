@@ -91,7 +91,7 @@ Ik heb gebruik gemaakt van de [Web Storage API](https://developer.mozilla.org/en
 
 Ik heb hiervoor sessionStorage gebruikt. sessionStorage werkt een beetje als cookies, het maakt een storage area die de data van de huidige sessie bewaart. Deze data wordt bewaart tot de tab gesloten wordt.
 
-Je hebt ook localStorage, dit doet hetzelfde maar bewaart het zelfs als de tab gesloten wordt.
+Je hebt ook localStorage, dit doet hetzelfde maar bewaart het zelfs als de tab gesloten wordt. Het voordeel van deze is dat deze een veel grotere storage heeft dan sessionStorage.
 
 ### Verbeterpunten
 1. Hoewel ik gebruik heb gemaakt van het blurs and gradients en page-transition gedeelte van de prompt, is het niet echt insane geworden.
