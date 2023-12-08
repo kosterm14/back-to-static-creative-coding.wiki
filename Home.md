@@ -31,6 +31,7 @@ Het idee was dat er een hexagon grid spawnde om de knop heen die je ingedrukt ha
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/c0d63ec3-9af2-4830-a443-c0e5badf4d2b)
 
+https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/44f620b7-867c-4e29-b2c1-13af33e2e588
 
 Ik koos er toen voor om te gaan voor een loading screen in plaats van een echte page-transition. Ik heb hier een snel ontwerp voor gemaakt.
 
