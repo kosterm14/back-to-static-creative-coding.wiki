@@ -111,3 +111,5 @@ Ik heb vandaag een code/design review gehad met wat eerstejaars en hier [issues 
 ### Verbeterpunten
 1. Hoewel ik gebruik heb gemaakt van het blurs and gradients en page-transition gedeelte van de prompt, is het niet echt insane geworden.
 2. Ik gebruik nu een onMount delay van 3000ms voor mijn loadingscreen, er wordt niet echt iets geladen dus een loading screen is niet eens echt nodig.
+
+# Week 2
