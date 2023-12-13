@@ -121,6 +121,6 @@ Ik heb vandaag een code/design review gehad met wat eerstejaars en hier [issues 
 
 Ik heb een snel Figma ontwerp gemaakt om mijn idee wat beter te visualiseren.
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/28a9e3b0-e8bc-4eeb-8455-f292fe563725)
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/458c9c87-94fc-429b-8128-033150a844f3)
 
 Het idee is dus dat je de toggle drukt, er komt dan een abstracte gradient paint splash die de achtergrond vult. Na een tijdje komt er een gravitational black hole die de pagina opzuigt. Je komt dat in de black hole en eindigt op een nieuwe pagina. 
