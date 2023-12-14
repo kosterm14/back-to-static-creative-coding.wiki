@@ -141,3 +141,6 @@ https://www.youtube.com/watch?v=PNbgkJZWPmo&ab_channel=CodeInstinct
         mask-position: 50px 0px;
     }
 ```
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/0f4bd938-b96e-4280-9b02-bfbbfa637c85)
+
