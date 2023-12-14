@@ -144,3 +144,7 @@ https://www.youtube.com/watch?v=PNbgkJZWPmo&ab_channel=CodeInstinct
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/0f4bd938-b96e-4280-9b02-bfbbfa637c85)
 
+https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode#color-burn
+https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/repeating-conic-gradient
+https://codepen.io/alvaromontoro/pen/abGMZbz
