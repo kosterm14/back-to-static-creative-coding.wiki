@@ -115,9 +115,11 @@ Ik heb vandaag een code/design review gehad met wat eerstejaars en hier [issues 
 
 # Week 2
 
+https://www.youtube.com/watch?v=PNbgkJZWPmo&ab_channel=CodeInstinct
+
 ## Idee - Paint splash black hole toggle
 
-`Gravitational` `abstract gradient` `toggle`
+### `Gravitational` `abstract gradient` `toggle`
 
 Ik heb een snel Figma ontwerp gemaakt om mijn idee wat beter te visualiseren.
 
