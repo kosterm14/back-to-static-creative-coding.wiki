@@ -382,7 +382,9 @@ Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houde
 ### JS
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9928e6f-32d4-480c-b0f3-b882783319cf" width= "50%">
 
-# Week 3 -Grayscale mystical tiles
+# Week 3
+
+## Idee - Grayscale mystical tiles
 
 ### `sad` `mystic` `mosaic layout`
 
