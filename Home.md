@@ -340,8 +340,13 @@ Ik heb herhalende waarden gecombineerd in mijn css om mezelf zo niet te hoeven r
 Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houden.
 
 ## W3C Validator
+### HTML
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/e73e76ab-fb7c-4d2a-a1fd-de7160218307)
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/df530322-26a1-483f-8b4d-284044cdd298)
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/9fe81ebc-722b-46bd-b69d-d8783e172b1e)
+
 ### CSS
-<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a6dc4292-ac56-4587-befe-ec5cdb1fbf1e" width= "50%">
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a6dc4292-ac56-4587-befe-ec5cdb1fbf1e" width= "100%">
 
 ### JS
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9928e6f-32d4-480c-b0f3-b882783319cf" width= "50%">
