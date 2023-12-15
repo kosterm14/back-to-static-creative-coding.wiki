@@ -146,7 +146,7 @@ Ik kwam er toen achter dat dit non standard property's zijn en dat ik ze eigenli
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/0f4bd938-b96e-4280-9b02-bfbbfa637c85)
 
-Ik heb toen met behulp van [dit voorbeeld](https://codepen.io/alvaromontoro/pen/abGMZbz) en [repeating-conic-gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/repeating-conic-gradient)
+Ik heb toen met behulp van [dit voorbeeld](https://codepen.io/alvaromontoro/pen/abGMZbz) en [repeating-conic-gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/repeating-conic-gradient) een nieuw idee bedacht voor een abstract gradient
 
 ```css
 .splash {
