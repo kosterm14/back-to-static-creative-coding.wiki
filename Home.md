@@ -389,3 +389,5 @@ Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houde
 ### `Sad` `mystic` `mosaic layout`
 
 https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/e8da90a7-e87c-4186-972a-546877875639)
