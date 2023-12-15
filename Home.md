@@ -286,5 +286,55 @@ input:focus + .slider {
 ## Best practices/Code conventies
 
 ### DRY
+```css
+    .splash,
+    .splash2,
+    .splash3,
+    .splash4 {
+        width: 100%;
+        height: 100%;
+
+        background: radial-gradient(#ee82ee 22%, #0000 0),
+            linear-gradient(to right, #00ff1a, #feb47b);
+        background-repeat: no-repeat;
+        filter: blur(20px) contrast(50);
+        box-shadow: 0 0 0 50px #fff;
+        position: absolute;
+        z-index: 0;
+        align-items: center;
+
+        mix-blend-mode: color-burn;
+        animation-timing-function: ease-in-out;
+    }
+```
+Ik heb herhalende waarden gecombineerd in mijn css om mezelf zo niet te hoeven repeaten.
 
 ### Code refactoring
+```html
+<body role="application" on:mousemove={handleMouseMove}>
+    <div id="container">
+        <label class="switch">
+            <input type="checkbox" on:click={handleClick} />
+            <span class="slider round"></span>
+        </label>
+
+        {#if color}
+            <div class="splash"></div>
+            <div class="splash2"></div>
+            <div class="splash3"></div>
+            <div class="splash4"></div>
+        {/if}
+
+        {#if blackHole}
+            <div class="blackHole"></div>
+            {#each stars as star (star.id)}
+                <div
+                    class="star"
+                    style="top: {star.top}%; left: {star.left}%; width: {star.size}px; height: {star.size}px"
+                ></div>
+            {/each}
+        {/if}
+    </div>
+</body>
+```
+Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houden.
