@@ -150,11 +150,12 @@ Ik heb toen met behulp van [dit voorbeeld](https://codepen.io/alvaromontoro/pen/
 ```css
 .splash {
         background:
-            repeating-conic-gradient(#ff00ff 0 1%, #0000 0 11%),
-            repeating-conic-gradient(#0000 0 7%, #00ffff 0 9%) 50% / 100% 500%,
-            repeating-conic-gradient(#0000 0 5%, #ffd700 0 7%) 50% / 500% 800%;
+            repeating-conic-gradient(var(--color-purple) 0 1%, #0000 0 11%),
+            repeating-conic-gradient(#0000 0 7%, var(--color-cyan) 0 9%) 50% /
+                100% 500%,
+            repeating-conic-gradient(#0000 0 5%, var(--color-gold) 0 7%) 50% /
+                500% 800%;
         animation: ripple 5s infinite;
-
         mix-blend-mode: color-burn;
     }
 ```
@@ -310,7 +311,7 @@ input:focus + .slider {
 Ik heb herhalende waarden gecombineerd in mijn css om mezelf zo niet te hoeven repeaten.
 
 ### Custom properties
-```
+```css
 :root {
         --color-pink: #ee82ee;
         --color-green: #00ff1a;
