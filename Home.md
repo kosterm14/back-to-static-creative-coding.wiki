@@ -264,7 +264,7 @@ Mijn pagina zit vol met animaties en bewegende kleuren. Ik heb hierdoor gekozen 
 ### Tabben
 De hele website is bruikbaar zonder een muis. Ik heb dit gedaan door een `input: focus` toe te voegen aan mijn slider als feedback voor de gebruiker. Ook kun je de pagina resetten door op r te klikken op je toetsenbord.
 
-```'js
+```js
 onMount(() => {
         const handleKeyDown = (event) => {
             if (event.key === "r") {
@@ -282,3 +282,9 @@ input:focus + .slider {
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a986ed49-8644-4433-bf01-29a6f9a6965d)
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/adcd8505-5d63-40b2-b7af-fd82a40838d9)
+
+## Best practices/Code conventies
+
+### DRY
+
+### Code refactoring
