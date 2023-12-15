@@ -125,9 +125,9 @@ Ik heb een snel Figma ontwerp gemaakt om mijn idee wat beter te visualiseren.
 
 Het idee is dus dat je de toggle drukt, er komt dan een abstracte gradient paint splash die de achtergrond vult. Na een tijdje komt er een gravitational black hole die de pagina opzuigt. Je komt dat in de black hole en eindigt op een nieuwe pagina. 
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/5134b9d2-9d25-416e-98f0-38a787963978)
+Ik begon door met behulp van [deze](https://www.youtube.com/watch?v=PNbgkJZWPmo&ab_channel=CodeInstinct) tutorial een paint splash te maken als de switch is aangeklikt.
 
-https://www.youtube.com/watch?v=PNbgkJZWPmo&ab_channel=CodeInstinct
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/5134b9d2-9d25-416e-98f0-38a787963978" width= 50%>
 
 ```css
     img {
@@ -141,8 +141,11 @@ https://www.youtube.com/watch?v=PNbgkJZWPmo&ab_channel=CodeInstinct
         mask-position: 50px 0px;
     }
 ```
+Ik kwam er toen achter dat dit non standard property's zijn en dat ik ze eigenlijk niet moest gebruiken.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/0f4bd938-b96e-4280-9b02-bfbbfa637c85)
+
+Ik heb toen met behulp van [dit voorbeeld](https://codepen.io/alvaromontoro/pen/abGMZbz) en [repeating-conic-gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/repeating-conic-gradient)
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode#color-burn
 https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
