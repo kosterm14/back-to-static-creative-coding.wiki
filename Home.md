@@ -338,3 +338,10 @@ Ik heb herhalende waarden gecombineerd in mijn css om mezelf zo niet te hoeven r
 </body>
 ```
 Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houden.
+
+## W3C Validator
+### CSS
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a6dc4292-ac56-4587-befe-ec5cdb1fbf1e" width= "50%">
+
+### JS
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9928e6f-32d4-480c-b0f3-b882783319cf" width= "50%">
