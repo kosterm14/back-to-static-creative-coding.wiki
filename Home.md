@@ -294,11 +294,11 @@ input:focus + .slider {
         width: 100%;
         height: 100%;
 
-        background: radial-gradient(#ee82ee 22%, #0000 0),
-            linear-gradient(to right, #00ff1a, #feb47b);
+        background: radial-gradient(var(--color-pink) 22%, #0000 0),
+            linear-gradient(to right, var(--color-green), var(--color-orange));
         background-repeat: no-repeat;
         filter: blur(20px) contrast(50);
-        box-shadow: 0 0 0 50px #fff;
+        box-shadow: 0 0 0 50px var(--color-white);
         position: absolute;
         z-index: 0;
         align-items: center;
@@ -308,6 +308,35 @@ input:focus + .slider {
     }
 ```
 Ik heb herhalende waarden gecombineerd in mijn css om mezelf zo niet te hoeven repeaten.
+
+### Custom properties
+```
+:root {
+        --color-pink: #ee82ee;
+        --color-green: #00ff1a;
+        --color-orange: #feb47b;
+        --color-purple: #ff00ff;
+        --color-cyan: #00ffff;
+        --color-gold: #ffd700;
+        --color-light-green: #adff2f;
+        --color-red-orange: #ff4500;
+        --color-dodger-blue: #1e90ff;
+        --color-deep-pink: #ff1493;
+        --color-deep-sky-blue: #00bfff;
+        --color-tomato: #ff6347;
+        --color-chartreuse: #7fff00;
+        --color-dark-orange: #ff8c00;
+        --color-indigo: #4b0082;
+        --color-white: #fff;
+        --color-light-grey: #ccc;
+        --color-blue: #2196f3;
+        --color-black: rgba(0, 0, 0, 1);
+        --color-black-70: rgba(0, 0, 0, 0.7);
+        --color-black-50: rgba(0, 0, 0, 0.5);
+        --color-black-30: rgba(0, 0, 0, 0.3);
+    }
+```
+Om mezelf niet te hoeven herhalen heb ik de kleuren ook in custom properties gezet.
 
 ### Code refactoring
 ```html
