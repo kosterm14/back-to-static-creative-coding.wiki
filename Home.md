@@ -147,7 +147,116 @@ Ik kwam er toen achter dat dit non standard property's zijn en dat ik ze eigenli
 
 Ik heb toen met behulp van [dit voorbeeld](https://codepen.io/alvaromontoro/pen/abGMZbz) en [repeating-conic-gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/repeating-conic-gradient)
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode#color-burn
-https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
-https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/repeating-conic-gradient
-https://codepen.io/alvaromontoro/pen/abGMZbz
+```css
+.splash {
+        background:
+            repeating-conic-gradient(#ff00ff 0 1%, #0000 0 11%),
+            repeating-conic-gradient(#0000 0 7%, #00ffff 0 9%) 50% / 100% 500%,
+            repeating-conic-gradient(#0000 0 5%, #ffd700 0 7%) 50% / 500% 800%;
+        animation: ripple 5s infinite;
+
+        mix-blend-mode: color-burn;
+    }
+```
+
+Ik heb hiernaast gebruik gemaakt van [mix-blend-mode: color burn](https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode#color-burn)
+
+Dit heb ik met een css animatie laten bewegen
+
+```css
+@keyframes ripple {
+        0%,
+        100% {
+            transform: scale(1.5) rotate(0deg);
+        }
+        10%,
+        90% {
+            transform: scale(0.8) rotate(-36deg);
+        }
+        20%,
+        80% {
+            transform: scale(0.6) rotate(-72deg);
+        }
+        30%,
+        70% {
+            transform: scale(0.4) rotate(-108deg);
+        }
+        40%,
+        60% {
+            transform: scale(0.2) rotate(-144deg);
+        }
+    }
+```
+
+Ik heb een blackhole gemaakt met een `radial-gradient` en deze met css animaties geanimeerd.
+
+```css
+background: radial-gradient(
+            circle,
+            rgba(0, 0, 0, 1) 70%,
+            rgba(0, 0, 0, 0.7) 80%,
+            rgba(0, 0, 0, 0.5) 85%,
+            rgba(0, 0, 0, 0.3) 90%,
+            transparent 100%
+        );
+```
+
+```css
+@keyframes blackHole {
+        0% {
+            transform: translate(-50%, -50%) scale(0);
+        }
+        33% {
+            transform: translate(-50%, -50%) scale(0.3);
+        }
+        66% {
+            transform: translate(-10%, -10%) scale(0.6);
+        }
+        100% {
+            transform: translate(-50%, -50%) scale(1);
+        }
+    }
+
+@keyframes swirl {
+        0%,
+        100% {
+            transform: rotate(0deg);
+        }
+        50% {
+            transform: rotate(360deg);
+        }
+    }
+```
+## Toegankelijkheid
+
+### Mobile
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/11f61aa2-1a25-4677-9209-752523b4463f" width= 20%>
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/4b8f83cb-a744-4a92-ab91-d61159a7b51d" width= 50%>
+<br>
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/fd8c88c0-fae0-4045-a944-4a7024a75c1a" width= 20%>
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/51c4417a-0548-4cac-9f72-4a56078e8e16" width= 50%>
+
+### Reduced motion
+Mijn pagina zit vol met animaties en bewegende kleuren. Ik heb hierdoor gekozen gebruik te maken van [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) om een css animatie te veranderen en `animation: none` en `transition: none` toe te voegen.
+
+```css
+@media (prefers-reduced-motion: reduce) {
+        .splash,
+        .splash2,
+        .splash3,
+        .splash4 {
+            animation: none;
+        }
+        .slider.round,
+        .slider.round:before {
+            -webkit-transition: none;
+            transition: none;
+        }
+        @keyframes blackHole {
+            0%,
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+            }
+        }
+    }
+```
