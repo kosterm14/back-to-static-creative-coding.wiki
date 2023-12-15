@@ -1,6 +1,7 @@
 Ik ga elke week een idee van de [FDND concept roulette](https://conceptroulette.fdnd.nl/) maken en dit proces hieronder documenteren.
 - [Week 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#week-1)
 - [Week 2](https://github.com/kosterm14/back-to-static-creative-coding/wiki#week-2)
+- [Week 3](https://github.com/kosterm14/back-to-static-creative-coding/wiki#week-3)
 
 # Week 1
 
@@ -380,3 +381,9 @@ Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houde
 
 ### JS
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9928e6f-32d4-480c-b0f3-b882783319cf" width= "50%">
+
+# Week 3 -Grayscale mystical tiles
+
+### `sad` `mystic` `mosaic layout`
+
+https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
