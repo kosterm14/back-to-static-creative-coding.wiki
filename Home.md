@@ -161,7 +161,7 @@ Ik heb toen met behulp van [dit voorbeeld](https://codepen.io/alvaromontoro/pen/
     }
 ```
 
-Ik heb hiernaast gebruik gemaakt van [mix-blend-mode: color burn](https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode#color-burn)
+Ik heb hiernaast gebruik gemaakt van [mix-blend-mode: color burn](https://developer.mozilla.org/en-US/docs/Web/CSS/blend-mode#color-burn) met als inspiratie stefan's website van vorige week
 
 Dit heb ik met een css animatie laten bewegen
 
