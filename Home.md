@@ -416,7 +416,7 @@ Hiermee is het dus makkelijk om een eigen design te maken.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/2ce98918-2a84-4ee7-9480-189a0ba47f8d)
 
-Mijn plan was dus om een soort cirkel mosaic layout te maken waarin de tile's allemaal apart animeren. Ik dacht er toen aan om in plaats van tile's, hexagons te gebruiken omdat ik die wel mooi vond en toch al steeds hexagons gebruikte bij Visual Thinking.
+Mijn plan was dus om een soort cirkel mosaic layout te maken waarin de tile's allemaal apart animeren. Ik zou proberen puzzle pieces te gebruiken en dan zou alles in elkaar klikken enzo. Ik dacht er toen aan om in plaats van tile's, hexagons te gebruiken omdat ik die wel mooi vond en toch al steeds hexagons gebruikte bij Visual Thinking.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a1e32324-3b8d-4c45-8107-1d36c8e7008e)
 
