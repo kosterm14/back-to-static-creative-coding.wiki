@@ -436,7 +436,7 @@ Mijn plan was dus om een soort cirkel mosaic layout te maken waarin de tile's al
 
 Ik had een design gemaakt en deze in grijze tinten gemaakt om het sad te houden maar het werd uiteindelijk saai in plaats van sad. Ook ben ik niet zon grootte fan van het ontwerp. Omdat ik eigenlijk wel kleur wil gaan gebruiken besloot ik gewoon het hele idee weg te gooien en opnieuw te draaien in de roulette.
 
-## Idee 2 - Pink girly line art layout
+## Idee 2 - 90's Bar retro vibe
 
 ### `Syzygal` `retro line art` `mosaic layout`
 
