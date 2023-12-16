@@ -394,6 +394,20 @@ Ik heb om mijn mosaic layout te kunnen maken [een tutorial](https://medium.com/@
 
 In het voorbeeld hierboven wat ik gemaakt heb met behulp van de tutorial is zien dat de eerste tile 4 columns inneemt en 2 rows (4 breed 2 hoog). De tweede en derde tile nemen beiden 2 colums in (2 breed). Omdat de eerste tile al 2 hoog is zullen deze twee dus ook twee hoog zijn tenzij anders aangegeven.
 
+```html
+<div class="container">
+    <div class="tile">
+        <img src="http://via.placeholder.com/800x600/C72B41/800834" alt=""/>
+    </div>
+    <div class="tile">
+        <img src="http://via.placeholder.com/800x600/C72B41/800834" alt=""/>
+    </div>
+    <div class="tile">
+        <img src="http://via.placeholder.com/800x600/C72B41/800834" alt=""/>
+    </div>
+</div>
+```
+
 ```css
     .container {
         display: grid;
