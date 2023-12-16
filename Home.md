@@ -424,7 +424,7 @@ Ik had een design gemaakt en deze in grijze tinten gemaakt om het sad te houden 
 
 ## Idee 2 - Pink girly line art layout
 
-### `Glitzy` `retro line art` `mosaic layout`
+### `Electrical` `retro line art` `mosaic layout`
 
-Oke dus ik kreeg glitzy retro line art carousel maar ik wil eigenlijk mosaic layout nog een kans geven dus ik heb die gewoon zelf toegevoegd.
+Oke dus ik kreeg electrical retro line art carousel maar ik wil eigenlijk mosaic layout nog een kans geven dus ik heb die gewoon zelf toegevoegd.
 
