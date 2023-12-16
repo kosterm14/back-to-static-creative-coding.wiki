@@ -420,7 +420,7 @@ Mijn plan was dus om een soort cirkel mosaic layout te maken waarin de tile's al
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a1e32324-3b8d-4c45-8107-1d36c8e7008e)
 
-Ik had een design gemaakt en deze in grijze tinten gemaakt om het sad te houden maar het werd uiteindelijk saai in plaats van sad. Ook ben ik niet zon grootte van van het ontwerp. Omdat ik eigenlijk wel kleur wil gaan gebruiken besloot ik gewoon het hele idee weg te gooien en opnieuw te draaien in de roulette.
+Ik had een design gemaakt en deze in grijze tinten gemaakt om het sad te houden maar het werd uiteindelijk saai in plaats van sad. Ook ben ik niet zon grootte fan van het ontwerp. Omdat ik eigenlijk wel kleur wil gaan gebruiken besloot ik gewoon het hele idee weg te gooien en opnieuw te draaien in de roulette.
 
 ## Idee 2 - Pink girly line art layout
 
