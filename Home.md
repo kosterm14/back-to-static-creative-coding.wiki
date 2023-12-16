@@ -384,13 +384,15 @@ Ik heb consistente indentaties in mijn code om het zo leesbaar mogelijk te houde
 
 # Week 3
 
-## Idee - Grayscale mystical tiles
+## Idee 1 - Grayscale mystical tiles
 
 ### `Sad` `mystic` `mosaic layout`
 
-https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
+Ik heb om mijn mosaic layout te kunnen maken [een tutorial](https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae) gevonden waarmee ik makkelijk tile's kan maken in de mosaic layout.
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/e8da90a7-e87c-4186-972a-546877875639)
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/e8da90a7-e87c-4186-972a-546877875639" width= 50%>
+
+In het voorbeeld hierboven wat ik gemaakt heb met behulp van de tutorial is zien dat de eerste tile 4 columns inneemt en 2 rows (4 breed 2 hoog). De tweede en derde tile nemen beiden 2 colums in (2 breed). Omdat de eerste tile al 2 hoog is zullen deze twee dus ook twee hoog zijn tenzij anders aangegeven.
 
 ```css
     .container {
@@ -409,3 +411,17 @@ https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
         grid-column: span 2;
     }
 ```
+
+Hiermee is het dus makkelijk om een eigen design te maken.
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/2ce98918-2a84-4ee7-9480-189a0ba47f8d)
+
+Mijn plan was dus om een soort cirkel mosaic layout te maken waarin de tile's allemaal apart animeren. Ik dacht er toen aan om in plaats van tile's, hexagons te gebruiken omdat ik die wel mooi vond en toch al steeds hexagons gebruikte bij Visual Thinking.
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a1e32324-3b8d-4c45-8107-1d36c8e7008e)
+
+Ik had een design gemaakt en deze in grijze tinten gemaakt om het sad te houden maar het werd uiteindelijk saai in plaats van sad. Ook ben ik niet zon grootte van van het ontwerp. Omdat ik eigenlijk wel kleur wil gaan gebruiken besloot ik gewoon het hele idee weg te gooien en opnieuw te draaien in de roulette.
+
+## Idee 2 - 
+
+### 
