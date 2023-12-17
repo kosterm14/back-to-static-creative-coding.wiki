@@ -449,6 +449,87 @@ Ik begon met het maken van een ontwerp. Ik probeerde het een retro gevoel te gev
 ### Mosaic Layout
 Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae) om mijn mosaic layout te realiseren. Voor een betere uitleg zie: [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
 
+```css
+.container {
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        grid-gap: 1rem;
+    
+        border-radius: 2rem;
+        border: 20px solid var(--color-lineRed);
+        background: var(--color-lineOrange);
+    }
+
+.tile {
+        border-radius: 2rem;
+        border: 3px solid var(--color-linePurple);
+        background: var(--color-background);
+    }
+```
+
+```js
+<script>
+    let tiles = Array(10);
+</script>
+```
+
+Ik heb er een array van gemaakt zodat ik niet 10 keer een tile hoefte aan te maken. Ik geef hieronder de posities van de tiles aan zoals in het voorbeeld in [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
+
+```css
+.tile:nth-child(1) {
+        grid-column: span 4;
+        grid-row: span 2;
+    }
+
+    .tile:nth-child(2) {
+        grid-column: span 4;
+        grid-row: span 4;
+    }
+
+    .tile:nth-child(3) {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .tile:nth-child(4) {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .tile:nth-child(5) {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .tile:nth-child(6) {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .tile:nth-child(7) {
+        grid-column: span 4;
+        grid-row: span 3;
+    }
+
+    .tile:nth-child(8) {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .tile:nth-child(9) {
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+
+    .tile:nth-child(10) {
+        grid-column: span 4;
+        grid-row: span 2;
+    }
+```
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/1b26df0d-81af-4bf9-871a-912cfb2aeb15)
+
 ### SVG Paths
 Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
 
