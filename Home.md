@@ -453,7 +453,7 @@ Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layou
 Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
 
 ```html
-<svg class="linePurple" height="15" xmlns="http://www.w3.org/2000/svg">
+<svg height="15" xmlns="http://www.w3.org/2000/svg">
             <path
                 d="M0 0 L1500 0"
                 stroke="var(--color-linePurple)"
