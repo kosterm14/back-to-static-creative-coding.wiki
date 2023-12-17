@@ -452,7 +452,7 @@ https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
 ### SVG Paths
 Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
 
-```
+```html
 <svg class="linePurple" height="15" xmlns="http://www.w3.org/2000/svg">
             <path
                 d="M0 0 L1500 0"
@@ -473,7 +473,15 @@ Ik heb hiermee alle lijnen unieke posities gegeven en creëer zo de retro line a
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/00d33524-09c4-4655-af66-c0e1db19f287)
 
+Hier kwam ik op het probleem van het curven van de lijnen. Dit is ingewikkelder dan je zou denken en koste me erg veel tijd. Ik heb gebruik gemaakt van de [W3S svg path docs](https://www.w3schools.com/graphics/svg_path.asp) en de [MDN web svg curve commands docs](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands) om een basic understanding te krijgen van hoe ik dit aan moet pakken.
 
-https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands
-https://www.w3schools.com/graphics/svg_path.asp
-https://svg-path-visualizer.netlify.app/#M0%200%20L1500%200%20Q%201600%20100%2C%201500%20200
+Ik kwam erachter dat ik gebruik moest maken van een Q (Quadratic bézier curve). Hieronder is een uitleg van W3S:
+
+> Bézier curves are used to model smooth curves that can be scaled indefinitely. Generally, the user selects two endpoints and one or two control points. A Bézier curve with one control point is called a quadratic Bézier curve and the kind with two control points is called cubic.
+The following example creates a quadratic Bézier curve, where A and C are the start and end points, B is the control point:
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/c9742cdf-87aa-43bc-99c7-90fb65e2ad34)
+
+Je geeft aan waar de lijn begint (punt A), waar de lijn eindigt (punt C) en je geeft aan hoe de lijn moet curven (punt B).
+
+Ik heb mijn idee daarna uitgeschreven in een [svg path visualizer](https://svg-path-visualizer.netlify.app/#M0%200%20L1500%200%20Q%201600%20100%2C%201500%20200)
