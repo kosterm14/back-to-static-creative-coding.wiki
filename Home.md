@@ -484,13 +484,13 @@ The following example creates a quadratic Bézier curve, where A and C are the s
 
 Je geeft aan waar de lijn begint (punt A), waar de lijn eindigt (punt C) en je geeft aan hoe de lijn moet curven (punt B).
 
-Ik heb mijn idee daarna uitgeschreven in een [svg path visualizer](https://svg-path-visualizer.netlify.app/#M0%200%20L1500%200%20Q%201600%20100%2C%201500%20200)
+Ik heb mijn idee daarna uitgeschreven in een [svg path visualizer](https://svg-path-visualizer.netlify.app/#M1300%200%20Q%201350%2035%2C%201300%2070)
 
-<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/6a5ece5b-1a7c-4078-9934-de4b4c3e6d1a" width= 70%>
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/5b00723a-df6a-436b-aa6d-e9941fb82e98" width= 70%>
 
 Hier krijg je een visualisatie van je curve met een uitleg van wat je code doet.
 
-`M0 0 L1500 0 Q 1600 100, 1500 200`
+`M1300 0 Q 1350 35, 1300 70`
 
 Zoals je ziet klopt deze curve met mijn Figma ontwerp.
 
