@@ -447,7 +447,7 @@ Oke dus ik kreeg syzygal retro line art carousel maar ik wil eigenlijk mosaic la
 Ik begon met het maken van een ontwerp. Ik probeerde het een retro gevoel te geven dat past bij de retro line art. Ook heb ik de zon, de aarde en de maan in vinyls gezet omdat syzygal te maken heeft met de posities van die drie planeten. Het plan is om de vinyl's en de auto te animeren. Ook wil ik de line art animeren onMount.
 
 ### Mosaic Layout
-https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
+Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae) om mijn mosaic layout te realiseren. Voor een betere uitleg zie: [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
 
 ### SVG Paths
 Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
