@@ -449,6 +449,25 @@ Ik begon met het maken van een ontwerp. Ik probeerde het een retro gevoel te gev
 ### Mosaic Layout
 Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae) om mijn mosaic layout te realiseren. Voor een betere uitleg zie: [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
 
+```js
+<script>
+    let tiles = Array(10);
+</script>
+```
+
+```svelte
+<main>
+    <img src="assets/retrogirl.png" alt="" />
+    <section class="container">
+        {#each tiles as tile}
+            <section class="tile"></section>
+        {/each}
+    </section>
+</main>
+```
+
+Ik heb er een array van gemaakt zodat ik niet 10 keer een tile hoefte aan te maken. Ik geef hieronder de posities van de tiles aan zoals in het voorbeeld in [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
+
 ```css
 .container {
         display: grid;
@@ -466,28 +485,7 @@ Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layou
         border: 3px solid var(--color-linePurple);
         background: var(--color-background);
     }
-```
 
-```js
-<script>
-    let tiles = Array(10);
-</script>
-```
-
-Ik heb er een array van gemaakt zodat ik niet 10 keer een tile hoefte aan te maken. Ik geef hieronder de posities van de tiles aan zoals in het voorbeeld in [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
-
-```svelte
-<main>
-    <img src="assets/retrogirl.png" alt="" />
-    <section class="container">
-        {#each tiles as tile}
-            <section class="tile"></section>
-        {/each}
-    </section>
-</main>
-```
-
-```css
 .tile:nth-child(1) {
         grid-column: span 4;
         grid-row: span 2;
