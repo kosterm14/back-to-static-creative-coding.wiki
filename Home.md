@@ -448,3 +448,4 @@ Ik begon met het maken van een ontwerp. Ik probeerde het een retro gevoel te gev
 
 https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
 https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands
+https://www.w3schools.com/graphics/svg_path.asp
