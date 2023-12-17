@@ -508,5 +508,7 @@ Ik stelde mezelf de vraag, kan het niet anders? Ik was zo lang bezig met quadrat
 
 Ik herschreef mijn Q curve in een C formaat in de [svg path visualizer](https://svg-path-visualizer.netlify.app/#M1300%2C0%20C%201350%2C0%201350%2C70%201300%2C70) en kwam zo op een nieuwe path `M1300,0 C 1350,0 1350,70 1300,70`
 
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/0e8bc9bb-602a-442c-94a4-144f1d9e864b" width= 70%>
+
 Ik probeerde deze uit in mijn code en kwam op dit.
 
