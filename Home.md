@@ -463,7 +463,16 @@ Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
         </svg>
 ```
 
+Met de bovenstaande code geef ik aan dat er eerst naar 0x, 0y moet worden gegaan (M = Move to), hierna moet er een lijn getrokken worden van de startpositie (in dit geval dus 0x, 0y) naar de aangegeven eindpositie van 1500x, 0y (L =  Line to).
+
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/dda63e94-0785-4d5f-be03-d3b0beb51651)
+
+Hiermee teken je een lijn in je aangegeven stroke-width, kleur en height.
+
+Ik heb hiermee alle lijnen unieke posities gegeven en creëer zo de retro line art.
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/00d33524-09c4-4655-af66-c0e1db19f287)
+
 
 https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands
 https://www.w3schools.com/graphics/svg_path.asp
