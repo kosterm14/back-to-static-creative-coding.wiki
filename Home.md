@@ -453,14 +453,14 @@ Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layou
 Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
 
 ```html
-        <svg height="15" xmlns="http://www.w3.org/2000/svg">
-            <path
-                d="M0 0 L1500 0"
-                stroke="var(--color-linePurple)"
-                stroke-width="20"
-                fill="transparent"
-            />
-        </svg>
+ <svg height="15" xmlns="http://www.w3.org/2000/svg">
+      <path
+         d="M0 0 L1500 0"
+         stroke="var(--color-linePurple)"
+         stroke-width="20"
+         fill="transparent"
+      />
+ </svg>
 ```
 
 Met de bovenstaande code geef ik aan dat er eerst naar 0x, 0y moet worden gegaan (M = Move to), hierna moet er een lijn getrokken worden van de startpositie (in dit geval dus 0x, 0y) naar de aangegeven eindpositie van 1500x, 0y (L =  Line to).
