@@ -492,9 +492,14 @@ Hier krijg je een visualisatie van je curve met een uitleg van wat je code doet.
 
 `M1300 0 Q 1350 35, 1300 70`
 
+Move to 1300x 0y want dit is de eindpositie van de rechte lijn en dus de startpositie van de curve. 1300x 70y is het eindpunt. Dus startpunt: 1300x 0y, eindpunt: 1300x 70y. De Q geeft aan hoe de lijn moet curven, de curve gaat 50 pixels naar rechts en dus zetten we voor de x positie 1350, de curve is in het midden van de lijn dus neem ik de average van de Y posities. 0+70/2=35.
+
 Zoals je ziet geeft dit ongeveer de curve die ik wou.
 
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/28812d14-87ff-4d90-90a4-3c38c84550ba" width= 50%>
 
 Ik heb hierna paths geschreven met andere quadratic bézier curve's voor elke lijn.
 
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/2fa0ba72-a663-4d06-ae53-2f998e657e9e)
+
+Het is uiteindelijk gelukt maar dit ziet er naar mijn gevoel best lelijk uit.
