@@ -510,7 +510,7 @@ Ik herschreef mijn Q curve in een C formaat in de [svg path visualizer](https://
 
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/0e8bc9bb-602a-442c-94a4-144f1d9e864b" width= 70%>
 
-Ik probeerde deze uit in mijn code en kwam op dit.
+Ik herschreef met dit nieuwe path als basis mijn quadratic bezier curves naar bezier curves.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/9e4ec5db-17e1-4611-a599-94df11974309)
 
