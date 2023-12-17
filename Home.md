@@ -480,8 +480,18 @@ Ik kwam erachter dat ik gebruik moest maken van een Q (Quadratic bézier curve).
 > Bézier curves are used to model smooth curves that can be scaled indefinitely. Generally, the user selects two endpoints and one or two control points. A Bézier curve with one control point is called a quadratic Bézier curve and the kind with two control points is called cubic.
 The following example creates a quadratic Bézier curve, where A and C are the start and end points, B is the control point:
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/c9742cdf-87aa-43bc-99c7-90fb65e2ad34)
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/c9742cdf-87aa-43bc-99c7-90fb65e2ad34" width= 30%>
 
 Je geeft aan waar de lijn begint (punt A), waar de lijn eindigt (punt C) en je geeft aan hoe de lijn moet curven (punt B).
 
 Ik heb mijn idee daarna uitgeschreven in een [svg path visualizer](https://svg-path-visualizer.netlify.app/#M0%200%20L1500%200%20Q%201600%20100%2C%201500%20200)
+
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/6a5ece5b-1a7c-4078-9934-de4b4c3e6d1a" width= 70%>
+
+Hier krijg je een visualisatie van je curve met een uitleg van wat je code doet.
+
+`M0 0 L1500 0 Q 1600 100, 1500 200`
+
+Zoals je ziet klopt deze curve met mijn Figma ontwerp.
+
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/8f2198f2-93ca-4214-9061-46f9f4fa3179" width= 50%>
