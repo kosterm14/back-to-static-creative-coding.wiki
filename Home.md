@@ -527,8 +527,9 @@ Ik heb er een array van gemaakt zodat ik niet 10 keer een tile hoefte aan te mak
         grid-row: span 2;
     }
 ```
+Resultaat: 
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/1b26df0d-81af-4bf9-871a-912cfb2aeb15)
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/1b26df0d-81af-4bf9-871a-912cfb2aeb15" width= 50%>
 
 ### SVG Paths
 Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
