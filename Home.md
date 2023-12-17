@@ -476,6 +476,17 @@ Ik heb gebruik gemaakt van [deze tutorial](https://medium.com/@axel/mosaic-layou
 
 Ik heb er een array van gemaakt zodat ik niet 10 keer een tile hoefte aan te maken. Ik geef hieronder de posities van de tiles aan zoals in het voorbeeld in [Idee 1](https://github.com/kosterm14/back-to-static-creative-coding/wiki#idee-1---grayscale-mystical-tiles)
 
+```svelte
+<main>
+    <img src="assets/retrogirl.png" alt="" />
+    <section class="container">
+        {#each tiles as tile}
+            <section class="tile"></section>
+        {/each}
+    </section>
+</main>
+```
+
 ```css
 .tile:nth-child(1) {
         grid-column: span 4;
