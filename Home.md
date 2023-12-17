@@ -621,3 +621,4 @@ Na zoveel trial en error weet ik ook echt wat ik doe nu, ik kan nu redelijk makk
 
 Ik schreef ze hierna uit in code.
 
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/bbf59255-0f33-4ccb-84c2-ebbdbf897d5f)
