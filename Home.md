@@ -512,3 +512,6 @@ Ik herschreef mijn Q curve in een C formaat in de [svg path visualizer](https://
 
 Ik probeerde deze uit in mijn code en kwam op dit.
 
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/9e4ec5db-17e1-4611-a599-94df11974309)
+
+Precies wat ik wou!
