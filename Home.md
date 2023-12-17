@@ -504,7 +504,7 @@ Ik heb hierna paths geschreven met andere quadratic bézier curve's voor elke li
 
 Het is uiteindelijk gelukt maar dit ziet er naar mijn gevoel best lelijk uit.
 
-Ik stelde mezelf de vraag, kan het niet anders? Ik was zo lang bezig met quadratic bézier curve's en nu het eindelijk gelukt is ben ik er niet eens blij mee. Waarom gebruik ik eigenlijk geen normale C curve in plaats van de Q?
+Ik stelde mezelf de vraag, kan het niet anders? Ik was zo lang bezig met quadratic bézier curve's en nu het eindelijk gelukt is ben ik er niet eens blij mee. Waarom gebruik ik eigenlijk geen normale bezier curve (C) in plaats van de Q? Ik kon geen antwoord vinden op deze vraag. Ik gebruikte Q alleen omdat ik hem eerst vond, misschien was C wel precies wat ik nodig had. Maar 1 manier om hier achter te komen.
 
 Ik herschreef mijn Q curve in een C formaat in de [svg path visualizer](https://svg-path-visualizer.netlify.app/#M1300%2C0%20C%201350%2C0%201350%2C70%201300%2C70) en kwam zo op een nieuwe path `M1300,0 C 1350,0 1350,70 1300,70`
 
