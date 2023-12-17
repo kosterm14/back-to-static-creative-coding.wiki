@@ -492,6 +492,9 @@ Hier krijg je een visualisatie van je curve met een uitleg van wat je code doet.
 
 `M1300 0 Q 1350 35, 1300 70`
 
-Zoals je ziet klopt deze curve met mijn Figma ontwerp.
+Zoals je ziet geeft dit ongeveer de curve die ik wou.
 
-<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/8f2198f2-93ca-4214-9061-46f9f4fa3179" width= 50%>
+<img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/28812d14-87ff-4d90-90a4-3c38c84550ba" width= 50%>
+
+Ik heb hierna paths geschreven met andere quadratic bézier curve's voor elke lijn.
+
