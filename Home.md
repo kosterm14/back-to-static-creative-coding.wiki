@@ -450,7 +450,20 @@ Ik begon met het maken van een ontwerp. Ik probeerde het een retro gevoel te gev
 https://medium.com/@axel/mosaic-layouts-with-css-grid-d13f4e3ed2ae
 
 ### SVG Paths
-Ik heb de retro art lijnen gemaakt door een svg path te gebruiken. 
+Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
+
+```
+<svg class="linePurple" height="15" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M0 0 L1500 0"
+                stroke="var(--color-linePurple)"
+                stroke-width="20"
+                fill="transparent"
+            />
+        </svg>
+```
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/dda63e94-0785-4d5f-be03-d3b0beb51651)
 
 https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths#curve_commands
 https://www.w3schools.com/graphics/svg_path.asp
