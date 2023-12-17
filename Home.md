@@ -616,3 +616,8 @@ Omdat deze curve wat complexer is heb ik er nu wel voor gekozen een quadratic be
 Zoals altijd begon ik door hem in de [svg path visualizer](https://svg-path-visualizer.netlify.app/#M170%2C10%20Q10%2C10%2010%2C170) te maken.
 
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/219cf80b-2bc2-48cb-ac50-48ec31f0b83c" width= 70%>
+
+Na zoveel trial en error weet ik ook echt wat ik doe nu, ik kan nu redelijk makkelijk Q en C curves schrijven.
+
+Ik schreef ze hierna uit in code.
+
