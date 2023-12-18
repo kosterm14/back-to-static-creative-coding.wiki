@@ -622,3 +622,9 @@ Na zoveel trial en error weet ik ook echt wat ik doe nu, ik kan nu redelijk makk
 Ik schreef ze hierna uit in code.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/bbf59255-0f33-4ccb-84c2-ebbdbf897d5f)
+
+### Optimalisatie
+
+Ik heb op dit moment mijn lijnen in 5 secties gemaakt met 5 lijnen in elke sectie. Dit zorgt ervoor dat ik 25 svg's heb die de lijnen tekenen. Ik ga proberen dit te doen met 5 lange svg paths die de hele lijn bevatten (1 voor elke kleur).
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9294cba-09c5-423d-bd09-26e4a5575860)
