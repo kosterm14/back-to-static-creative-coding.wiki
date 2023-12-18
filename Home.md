@@ -631,7 +631,7 @@ Ik heb op dit moment mijn lijnen in 5 secties gemaakt met 5 lijnen in elke secti
 
 Ik ga proberen dit te doen met 5 lange svg paths die de hele lijn bevatten (1 voor elke kleur).
 
-Ik begon eerst door dit te maken in de svg path visualizer
+Ik begon eerst door dit te maken in de [svg path visualizer](https://svg-path-visualizer.netlify.app/#M0%200%20L1500%200%20C%201600%2C0%201600%2C168%201500%2C168%20L400%20168%20Q100%2C170%20100%2C500%20L100%2C%201000)
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/d9d1f682-7b2f-40c4-8e1f-ad5789fd1f0c)
 
