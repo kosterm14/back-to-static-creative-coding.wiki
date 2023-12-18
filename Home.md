@@ -625,6 +625,19 @@ Ik schreef ze hierna uit in code.
 
 ### Optimalisatie
 
-Ik heb op dit moment mijn lijnen in 5 secties gemaakt met 5 lijnen in elke sectie. Dit zorgt ervoor dat ik 25 svg's heb die de lijnen tekenen. Ik ga proberen dit te doen met 5 lange svg paths die de hele lijn bevatten (1 voor elke kleur).
+Ik heb op dit moment mijn lijnen in 5 secties gemaakt met 5 lijnen in elke sectie. Dit zorgt ervoor dat ik 25 svg's heb die de lijnen tekenen.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9294cba-09c5-423d-bd09-26e4a5575860)
+
+Ik ga proberen dit te doen met 5 lange svg paths die de hele lijn bevatten (1 voor elke kleur).
+
+Ik begon eerst door dit te maken in de svg path visualizer
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/d9d1f682-7b2f-40c4-8e1f-ad5789fd1f0c)
+
+Ik kwam hiermee op deze path
+
+`M0 0 L1500 0 C 1600,0 1600,168 1500,168 L400 168 Q100,170 100,500 L100, 1000`
+
+Ik heb hiermee 5 lange lijnen getekent in mijn code (ipv 25 korte wat ik eerst had)
+
