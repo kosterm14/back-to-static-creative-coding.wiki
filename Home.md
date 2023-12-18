@@ -639,17 +639,41 @@ Ik kwam hiermee op deze path
 
 `M0 0 L1500 0 C 1600,0 1600,168 1500,168 L400 168 Q100,170 100,500 L100, 1000`
 
-Ik heb hiermee 5 lange lijnen getekent in mijn code (ipv 25 korte wat ik eerst had)
+Ik heb hiermee 5 lange lijnen getekent in mijn code, 1 per kleur (ipv 25 korte wat ik eerst had)
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/72d1923b-ba02-4e06-80f7-bec48e1899dd)
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/c12c16b8-83dc-481c-80f0-1f4d1b3c2257)
 
 ```html
- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1100">
-     <path
-         d="M0 50 L1500 50 C 1600,50 1600,218 1500,218 L400 218 Q100,230 100,550 L100, 1050"
-         stroke="var(--color-linePurple)"
-         stroke-width="20"
-         fill="transparent"
-     />
- </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1100">
+            <path
+                d="M0 50 L1500 50 C 1700,50 1700,318 1500,318 L400 318 Q195,310 200,550 L200, 1000"
+                stroke="var(--color-linePurple)"
+                stroke-width="15"
+                fill="transparent"
+            />
+            <path
+                d="M0 70 L1500 70 C 1673,70 1673,298 1500,298 L400 298 Q180,290 180,530 L180, 1000"
+                stroke="var(--color-lineGreen)"
+                stroke-width="15"
+                fill="transparent"
+            />
+            <path
+                d="M0 90 L1500 90 C 1646,90 1646,278 1500,278 L400 278 Q160,275 160,510 L160, 1000"
+                stroke="var(--color-lineYellow)"
+                stroke-width="15"
+                fill="transparent"
+            />
+            <path
+                d="M0 110 L1500 110 C 1619,110 1619,258 1500,258 L400 258 Q140,260 140,490 L140, 1000"
+                stroke="var(--color-lineOrange)"
+                stroke-width="15"
+                fill="transparent"
+            />
+            <path
+                d="M0 130 L1500 130 C 1592,130 1592,238 1500,238 L400 238 Q125,245 120,470 L120, 1000"
+                stroke="var(--color-lineRed)"
+                stroke-width="15"
+                fill="transparent"
+            />
+        </svg>
 ```
