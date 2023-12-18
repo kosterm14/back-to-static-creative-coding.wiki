@@ -643,7 +643,7 @@ Ik heb hiermee 5 lange lijnen getekent in mijn code (ipv 25 korte wat ik eerst h
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/72d1923b-ba02-4e06-80f7-bec48e1899dd)
 
-```
+```html
  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1100">
      <path
          d="M0 50 L1500 50 C 1600,50 1600,218 1500,218 L400 218 Q100,230 100,550 L100, 1050"
