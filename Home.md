@@ -627,7 +627,7 @@ Ik schreef ze hierna uit in code.
 
 Ik heb op dit moment mijn lijnen in 5 secties gemaakt met 5 lijnen in elke sectie. Dit zorgt ervoor dat ik 25 svg's heb die de lijnen tekenen.
 
-![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/a9294cba-09c5-423d-bd09-26e4a5575860)
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/60a45c5d-830c-45bd-bb8f-bb8d83cf94e1)
 
 Ik ga proberen dit te doen met 5 lange svg paths die de hele lijn bevatten (1 voor elke kleur).
 
