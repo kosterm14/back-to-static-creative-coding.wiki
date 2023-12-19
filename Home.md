@@ -677,3 +677,7 @@ Ik heb hiermee 5 lange lijnen getekent in mijn code, 1 per kleur (ipv 25 korte w
             />
         </svg>
 ```
+
+Ik heb hieronder nog een keer duidelijk proberen te maken wat het pad precies tekent.
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/2e087040-0ca6-4498-8788-64e3f2ac552e)
