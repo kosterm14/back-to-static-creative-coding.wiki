@@ -761,7 +761,7 @@ Ik heb daarom vinyl's in de kleuren van die planeten gemaakt om de planeten te r
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/d6f18866-17e4-4534-ac41-508bc06dfcc5)
 
 ```css
-@keyframes syzygal1 {
+    @keyframes syzygal1 {
         0%, 100% {
             transform: translateX(-30%);
         }
@@ -811,3 +811,91 @@ Ik heb daarom vinyl's in de kleuren van die planeten gemaakt om de planeten te r
 ```
 
 Dit was opzich een beetje een meh idee naar mijn mening, het was gewoon moeilijk iets leuks te bedenken voor dit.
+
+### Jukebox
+
+Ik heb music notes toegevoegd aan de jukebox doormiddel van [deze codepen](https://codepen.io/MaryG/pen/wJMMdw) ik heb deze de kleuren gegeven van de retro line art.
+
+```css
+    @keyframes notes {
+        0% {
+            transform: scale(1) translate(0, 0);
+            opacity: 0;
+        }
+        50% {
+            opacity: 1;
+            transform: scale(1.5) translate(70%, -90%);
+        }
+        80% {
+            opacity: 1;
+            transform: scale(1.5) translate(140%, -180%);
+        }
+        100% {
+            transform: scale(1.5) translate(140%, -180%);
+            opacity: 0;
+        }
+    }
+```
+
+### Performance
+Omdat ik zoveel css animaties heb zocht ik naar iets om de performance te verbeteren. Ik kwam toen op [will-change](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change). Zo geef je vooraf aan je browser aan wat je gaat veranderen zodat het zich daarop voor kan bereiden.
+
+```css
+    .animateGreen,
+    .animateYellow,
+    .animateOrange,
+    .animateRed {
+        will-change: stroke-dashoffset, visibility;
+    }
+
+    .animatePurple {
+        will-change: stroke-dashoffset;
+    }
+
+    main,
+    .girl1,
+    .girl2,
+    .blue,
+    .orange,
+    .gray,
+    .jukebox,
+    #raceCar,
+    .tile,
+    .music {
+        will-change: visibility, opacity;
+    }
+
+    .gray:hover,
+    .orange:hover,
+    .blue:hover,
+    #raceCar:hover,
+    .tile:hover {
+        will-change: filter;
+    }
+
+    .gray,
+    .blue,
+    .orange {
+        will-change: transform, animation-play-state;
+    }
+
+    .container {
+        will-change: box-shadow;
+    }
+
+    .noot-1,
+    .noot-2,
+    .noot-3,
+    .noot-4,
+    .noot-5 {
+        will-change: transform, opacity;
+    }
+
+    .noot-1:hover,
+    .noot-2:hover,
+    .noot-3:hover,
+    .noot-4:hover,
+    .noot-5:hover {
+        will-change: filter, animation-play-state;
+    }
+```
