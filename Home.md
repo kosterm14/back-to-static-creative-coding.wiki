@@ -883,6 +883,7 @@ Ook heb ik de jukebox een shake animatie gegeven
         }
     }
 ```
+Dit begint met een zware shake en deze shake wordt langzaam en rustiger.
 
 ### Performance
 Omdat ik zoveel css animaties heb zocht ik naar iets om de performance te verbeteren. Ik kwam toen op [will-change](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change). Zo geef je vooraf aan je browser aan wat je mogelijk gaat veranderen zodat het zich daarop voor kan bereiden.
