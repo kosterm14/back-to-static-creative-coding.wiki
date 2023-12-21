@@ -750,3 +750,41 @@ Ik kwam toen op [animateMotion](https://developer.mozilla.org/en-US/docs/Web/SVG
 Ik heb hierboven dus een animateMotion gezet op de paarse lijn. Je moet in een animateMotion ook een path aangeven om te volgen maar als je al een existing path hebt, in dit geval de paarse lijn, kun je mpath gebruiken om daar naar te verwijzen. Met het mpath element verwijs ik naar de id= "racepath" van de path om zo aan te geven dat ze bij elkaar horen. 
 
 Dit is een simpele animatie van 10 seconden die oneindig door blijft gaan waarin de image het aangewezen pad volgt en automatisch meerotate met de curves (in dit geval de quadratic bezier curve en bezier curve).
+
+### Syzygy
+Een Syzygie is blijkbaar als de maan, aarde en zon op een lijn staan. 
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/4dbc6c36-c58f-4320-a89a-86c297c78132)
+
+Ik heb daarom vinyl's in de kleuren van die planeten gemaakt om de planeten te representeren in de stijl van de rest van de website. Deze geef ik een css animatie zodat ze op een lijn komen te staan en toon hiermee een syzygie.
+
+![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/d6f18866-17e4-4534-ac41-508bc06dfcc5)
+
+```css
+@keyframes syzygal1 {
+        0%, 100% {
+            transform: translateX(0);
+        }
+        50% {
+            transform: translateX(-300%);
+        }
+    }
+
+    @keyframes syzygal2 {
+        0%, 100% {
+            transform: translateX(0);
+        }
+        50% {
+            transform: translateX(-150%);
+        }
+    }
+
+    .gray {
+        animation: syzygal1 9s infinite;
+    }
+
+    .orange {
+        animation: syzygal2 9s infinite;
+    }
+```
+
