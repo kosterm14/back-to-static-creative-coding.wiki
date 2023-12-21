@@ -720,7 +720,7 @@ Maar om een smooth animation te krijgen kwam ik al snel op heel veel keyframes e
 Ik kwam toen op [animateMotion](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion). Hiermee kon ik een image een svg path laten volgen. Perfect voor dit dus aangezien ik al helemaal svg paths heb uitgeschreven.
 
 ```html
-<path id="racePath"
+        <path id="racePath"
             class="animatePurple"
             d="M0 50 L1500 50 C 1700,50 1700,318 1500,318 L400 318 Q195,310 200,550 L200, 1000"
             stroke="var(--color-linePurple)"
@@ -735,7 +735,7 @@ Ik kwam toen op [animateMotion](https://developer.mozilla.org/en-US/docs/Web/SVG
             y="-80"
             height="100px"
             width="100px"
-        >
+         >
             <animateMotion
                 xlink:href="#raceCar"
                 dur="10s"
