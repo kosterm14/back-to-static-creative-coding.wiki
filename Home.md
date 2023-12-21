@@ -681,3 +681,70 @@ Ik heb hiermee 5 lange lijnen getekent in mijn code, 1 per kleur (ipv 25 korte w
 Ik heb hieronder nog een keer duidelijk proberen te maken wat het pad precies tekent.
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/2e087040-0ca6-4498-8788-64e3f2ac552e)
+
+### Car animation
+
+Ik probeerde eerst de auto te laten animeren doormiddel van css animaties.
+
+``` css
+@keyframes skrrt {
+    0% {
+        transform: translateX(0) translateY(0) rotate(0);
+    }
+    70% {
+        transform: translateX(-380%) translateY(0) rotate(0);
+    }
+    72% {
+        transform: translateX(-382%) translateY(2%) rotate(-18deg);
+    }
+    74% {
+        transform: translateX(-384%) translateY(4%) rotate(-36deg);
+    }
+    76% {
+        transform: translateX(-386%) translateY(6%) rotate(-54deg);
+    }
+    78% {
+        transform: translateX(-388%) translateY(8%) rotate(-72deg);
+    }
+    80% {
+        transform: translateX(-390%) translateY(10%) rotate(-90deg);
+    }
+    100% {
+        transform: translateX(-390%) translateY(30%) rotate(-90deg);
+    }
+}
+```
+
+Maar om een smooth animation te krijgen kwam ik al snel op heel veel keyframes. Ik zat toen te denken, dit kan vast wel anders.
+
+Ik kwam toen op [<animateMotion>](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion). Hiermee kon ik een image een svg path laten volgen. Perfect voor dit dus aangezien ik al helemaal svg paths heb uitgeschreven.
+
+```html
+<path id="racePath"
+            class="animatePurple"
+            d="M0 50 L1500 50 C 1700,50 1700,318 1500,318 L400 318 Q195,310 200,550 L200, 1000"
+            stroke="var(--color-linePurple)"
+            stroke-width="15"
+            fill="transparent"
+        />
+
+        <image
+            href="assets/car2.svg"
+            id="raceCar"
+            x="70"
+            y="-80"
+            height="100px"
+            width="100px"
+        >
+            <animateMotion
+                xlink:href="#raceCar"
+                dur="10s"
+                repeatCount="indefinite"
+                rotate="auto"
+            >
+                <mpath xlink:href="#racePath" />
+            </animateMotion>
+        </image>
+```
+
+Ik heb hierboven dus een animateMotion gezet op de paarse lijn. Met het mpath element verwijs ik naar de id= "racepath" van de path om zo aan te geven dat ze bij elkaar horen. Dit is een simpele animatie van 10 seconden die oneindig door blijft gaan waarin de image het aangewezen pad volgt en automatisch meerotate met de curves (in dit geval de quadratic bezier curve en bezier curve).
