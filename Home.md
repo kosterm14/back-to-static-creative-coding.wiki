@@ -812,6 +812,29 @@ Ik heb daarom vinyl's in de kleuren van die planeten gemaakt om de planeten te r
 
 Dit was opzich een beetje een meh idee naar mijn mening, het was gewoon moeilijk iets leuks te bedenken voor dit.
 
+Ik heb het uiteindelijk wat opgeleukt door er een mooie gradient box-shadow aan toe te voegen.
+
+```
+        @keyframes vinyl {
+        0%,
+        100% {
+            scale: 1;
+            border-radius: 50%;
+            box-shadow:
+                -5px -5px 5px 0px var(--color-linePurple),
+                5px -5px 5px 0px var(--color-lineGreen),
+                -5px 5px 5px 0px var(--color-lineYellow),
+                5px 5px 5px 0px var(--color-lineOrange),
+                -5px -5px 5px 0px var(--color-lineRed);
+        }
+        50% {
+            scale: 1.2;
+            border-radius: 50%;
+            box-shadow: none;
+        }
+    }
+```
+
 ### Jukebox
 
 Ik heb music notes toegevoegd aan de jukebox doormiddel van [deze codepen](https://codepen.io/MaryG/pen/wJMMdw) ik heb deze de kleuren gegeven van de retro line art.
@@ -833,6 +856,30 @@ Ik heb music notes toegevoegd aan de jukebox doormiddel van [deze codepen](https
         100% {
             transform: scale(1.5) translate(140%, -180%);
             opacity: 0;
+        }
+    }
+```
+
+Ook heb ik de jukebox een shake animatie gegeven
+
+```
+        @keyframes shake {
+        0%,
+        100% {
+            transform: translateX(0) rotate(0);
+        }
+        10%,
+        30%,
+        50%,
+        70%,
+        90% {
+            transform: translateX(-20px) rotate(-5deg);
+        }
+        20%,
+        40%,
+        60%,
+        80% {
+            transform: translateX(20px) rotate(5deg);
         }
     }
 ```
@@ -876,7 +923,7 @@ Omdat ik zoveel css animaties heb zocht ik naar iets om de performance te verbet
     .gray,
     .blue,
     .orange {
-        will-change: transform, animation-play-state;
+        will-change: transform, animation-play-state, box-shadow, border-radius;
     }
 
     .container {
@@ -897,5 +944,13 @@ Omdat ik zoveel css animaties heb zocht ik naar iets om de performance te verbet
     .noot-4:hover,
     .noot-5:hover {
         will-change: filter, animation-play-state;
+    }
+
+    .jukebox {
+        will-change: transform;
+    }
+
+    .jukebox:hover {
+        will-change: filter;
     }
 ```
