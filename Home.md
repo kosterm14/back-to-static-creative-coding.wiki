@@ -715,9 +715,9 @@ Ik probeerde eerst de auto te laten animeren doormiddel van css animaties.
 }
 ```
 
-Maar om een smooth animation te krijgen kwam ik al snel op heel veel keyframes. Ik zat toen te denken, dit kan vast wel anders.
+Maar om een smooth animation te krijgen kwam ik al snel op heel veel keyframes en het was toen nog heel choppy. Ik zat toen te denken, dit kan vast wel anders.
 
-Ik kwam toen op [<animateMotion>](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion). Hiermee kon ik een image een svg path laten volgen. Perfect voor dit dus aangezien ik al helemaal svg paths heb uitgeschreven.
+Ik kwam toen op [animateMotion](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/animateMotion). Hiermee kon ik een image een svg path laten volgen. Perfect voor dit dus aangezien ik al helemaal svg paths heb uitgeschreven.
 
 ```html
 <path id="racePath"
