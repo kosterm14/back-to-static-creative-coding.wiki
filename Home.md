@@ -541,7 +541,7 @@ Resultaat:
 <img src= "https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/1b26df0d-81af-4bf9-871a-912cfb2aeb15" width= 50%>
 
 ### SVG Paths
-Ik heb de retro art lijnen gemaakt door een svg path te gebruiken.
+Ik heb de retro art lijnen gemaakt door een svg path te gebruiken. Ik kwam op dit idee omdat Justus tijdens een les een keer had gezegd dat je svg paden zelf kon schrijven en dit was me bijgebleven.
 
 ```html
  <svg height="15" xmlns="http://www.w3.org/2000/svg">
