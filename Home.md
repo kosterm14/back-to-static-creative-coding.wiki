@@ -747,4 +747,4 @@ Ik kwam toen op [animateMotion](https://developer.mozilla.org/en-US/docs/Web/SVG
         </image>
 ```
 
-Ik heb hierboven dus een animateMotion gezet op de paarse lijn. Met het mpath element verwijs ik naar de id= "racepath" van de path om zo aan te geven dat ze bij elkaar horen. Dit is een simpele animatie van 10 seconden die oneindig door blijft gaan waarin de image het aangewezen pad volgt en automatisch meerotate met de curves (in dit geval de quadratic bezier curve en bezier curve).
+Ik heb hierboven dus een animateMotion gezet op de paarse lijn. Je moet in een animateMotion ook een path aangeven om te volgen maar als je al een existing path hebt, in dit geval de paarse lijn, kun je mpath gebruiken om daar naar te verwijzen. Met het mpath element verwijs ik naar de id= "racepath" van de path om zo aan te geven dat ze bij elkaar horen. Dit is een simpele animatie van 10 seconden die oneindig door blijft gaan waarin de image het aangewezen pad volgt en automatisch meerotate met de curves (in dit geval de quadratic bezier curve en bezier curve).
