@@ -838,7 +838,7 @@ Ik heb music notes toegevoegd aan de jukebox doormiddel van [deze codepen](https
 ```
 
 ### Performance
-Omdat ik zoveel css animaties heb zocht ik naar iets om de performance te verbeteren. Ik kwam toen op [will-change](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change). Zo geef je vooraf aan je browser aan wat je gaat veranderen zodat het zich daarop voor kan bereiden.
+Omdat ik zoveel css animaties heb zocht ik naar iets om de performance te verbeteren. Ik kwam toen op [will-change](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change). Zo geef je vooraf aan je browser aan wat je mogelijk gaat veranderen zodat het zich daarop voor kan bereiden.
 
 ```css
     .animateGreen,
