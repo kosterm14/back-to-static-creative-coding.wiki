@@ -763,7 +763,7 @@ Ik heb daarom vinyl's in de kleuren van die planeten gemaakt om de planeten te r
 ```css
 @keyframes syzygal1 {
         0%, 100% {
-            transform: translateX(0);
+            transform: translateX(-30%);
         }
         50% {
             transform: translateX(-300%);
@@ -772,19 +772,42 @@ Ik heb daarom vinyl's in de kleuren van die planeten gemaakt om de planeten te r
 
     @keyframes syzygal2 {
         0%, 100% {
-            transform: translateX(0);
+            transform: translateX(-10%);
         }
         50% {
             transform: translateX(-150%);
         }
     }
 
+    @keyframes syzygal3 {
+        0%, 100% {
+            transform: translateX(-10%);
+        }
+        50% {
+            transform: translateX(0%);
+        }
+    }
+
+    @keyframes move {
+        0%, 100% {
+            scale: 1;
+        }
+        50% {
+            scale: 1.2;
+        }
+    }
+
     .gray {
-        animation: syzygal1 9s infinite;
+        animation: syzygal1 9s infinite, move 9s cubic-bezier(0.47, 0, 0.745, 0.715) infinite;
     }
 
     .orange {
-        animation: syzygal2 9s infinite;
+        animation: syzygal2 9s infinite, move 9s cubic-bezier(0.47, 0, 0.745, 0.715) infinite;
+    }
+
+    .blue {
+        animation: syzygal3 9s infinite, move 9s cubic-bezier(0.47, 0, 0.745, 0.715) infinite;
     }
 ```
 
+Dit was opzich een beetje een meh idee naar mijn mening, het was gewoon moeilijk iets leuks te bedenken voor dit.
