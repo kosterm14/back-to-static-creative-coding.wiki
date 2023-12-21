@@ -752,7 +752,7 @@ Ik heb hierboven dus een animateMotion gezet op de paarse lijn. Je moet in een a
 Dit is een simpele animatie van 10 seconden die oneindig door blijft gaan waarin de image het aangewezen pad volgt en automatisch meerotate met de curves (in dit geval de quadratic bezier curve en bezier curve).
 
 ### Syzygy
-Een Syzygie is blijkbaar als de maan, aarde en zon op een lijn staan. 
+Een [Syzygie](https://nl.wikipedia.org/wiki/Syzygie_(astronomie)) is blijkbaar als de maan, aarde en zon op een lijn staan. 
 
 ![image](https://github.com/kosterm14/back-to-static-creative-coding/assets/61830362/4dbc6c36-c58f-4320-a89a-86c297c78132)
 
