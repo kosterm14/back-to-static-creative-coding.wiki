@@ -814,8 +814,8 @@ Dit was opzich een beetje een meh idee naar mijn mening, het was gewoon moeilijk
 
 Ik heb het uiteindelijk wat opgeleukt door er een mooie gradient box-shadow aan toe te voegen.
 
-```
-        @keyframes vinyl {
+```css
+    @keyframes vinyl {
         0%,
         100% {
             scale: 1;
@@ -862,8 +862,8 @@ Ik heb music notes toegevoegd aan de jukebox doormiddel van [deze codepen](https
 
 Ook heb ik de jukebox een shake animatie gegeven
 
-```
-        @keyframes shake {
+```css
+    @keyframes shake {
         0%,
         100% {
             transform: translateX(0) rotate(0);
